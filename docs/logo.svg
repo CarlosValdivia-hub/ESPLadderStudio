@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="mGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a7bd5"/>
+      <stop offset="100%" stop-color="#00d2ff"/>
+    </linearGradient>
+    <linearGradient id="ladGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7971e"/>
+      <stop offset="100%" stop-color="#ffd200"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="512" height="512" rx="56" fill="#0F0F0F"/>
+
+  <!-- Sutil borde -->
+  <rect x="2" y="2" width="508" height="508" rx="56" fill="none" stroke="#1E1E1E" stroke-width="4"/>
+
+  <!-- Letra M - trazo grueso, ángulos pronunciados -->
+  <path d="M 80 420
+           L 80 110
+           L 180 280
+           L 256 80
+           L 332 280
+           L 432 110
+           L 432 420"
+        fill="none" stroke="url(#mGrad)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Escalera pequeña apoyada en pata derecha, más arriba -->
+  <g stroke="url(#ladGrad)" stroke-width="6" stroke-linecap="round">
+    <line x1="400" y1="360" x2="388" y2="130"/>
+    <line x1="430" y1="360" x2="418" y2="130"/>
+    <line x1="397" y1="310" x2="427" y2="310"/>
+    <line x1="394" y1="260" x2="424" y2="260"/>
+    <line x1="391" y1="210" x2="421" y2="210"/>
+    <line x1="388" y1="160" x2="418" y2="160"/>
+  </g>
+
+  <!-- Brillo sutil -->
+  <ellipse cx="256" cy="420" rx="180" ry="6" fill="#ffffff" opacity="0.03"/>
+</svg>
