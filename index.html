@@ -387,24 +387,59 @@
             color: var(--text-secondary);
         }
 
-        /* ADSENSE PLACEHOLDER */
-        .adsense-section {
-            padding: 3rem 2rem;
-            text-align: center;
+        /* DONACIONES */
+        .donate-section {
+            padding: 6rem 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
         }
 
-        .adsense-placeholder {
-            max-width: 728px;
-            height: 90px;
-            margin: 0 auto;
-            border: 2px dashed var(--border);
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+        .donate-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .donate-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            text-decoration: none;
+            color: var(--text-primary);
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .donate-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--orange-start);
+        }
+
+        .donate-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .donate-card h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .donate-card p {
             color: var(--text-secondary);
             font-size: 0.9rem;
+        }
+
+        /* REPORTAR BUGS */
+        .bugs-section {
+            padding: 4rem 2rem;
+            text-align: center;
             background: var(--bg-card);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
         }
 
         /* DOWNLOAD */
@@ -660,11 +695,40 @@
         </div>
     </section>
 
-    <!-- ADSENSE -->
-    <section class="adsense-section">
-        <div class="adsense-placeholder">
-            [ Google AdSense - Banner 728x90 ]
+    <!-- DONACIONES -->
+    <section class="donate-section" id="donate">
+        <div class="section-title">
+            <h2>Apoya el proyecto</h2>
+            <p>Si ESPLadder Studio te es util, considera hacer una donacion para mantenerlo vivo.</p>
         </div>
+        <div class="donate-grid">
+            <a href="https://github.com/sponsors/CarlosValdivia-hub" class="donate-card" target="_blank">
+                <div class="donate-icon">❤️</div>
+                <h3>GitHub Sponsors</h3>
+                <p>Donacion recurrente o unica via GitHub</p>
+            </a>
+            <a href="https://ko-fi.com/espladderstudio" class="donate-card" target="_blank">
+                <div class="donate-icon">☕</div>
+                <h3>Ko-fi</h3>
+                <p>Cafecito de $3 para seguir desarrollando</p>
+            </a>
+            <a href="https://www.paypal.com/donate?hosted_button_id=XXXXXXX" class="donate-card" target="_blank">
+                <div class="donate-icon">💰</div>
+                <h3>PayPal</h3>
+                <p>Donacion con tarjeta o PayPal</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- REPORTAR BUGS -->
+    <section class="bugs-section" id="bugs">
+        <div class="section-title">
+            <h2>Reporta errores</h2>
+            <p>Encontraste un bug? Abrilo en GitHub y lo arreglamos.</p>
+        </div>
+        <a href="https://github.com/CarlosValdivia-hub/ESPLadderStudio/issues/new" class="btn-primary" target="_blank" style="display: inline-flex;">
+            🐛 Reportar un bug en GitHub
+        </a>
     </section>
 
     <!-- DOWNLOAD -->
@@ -703,8 +767,9 @@
             <div class="footer-links">
                 <a href="https://github.com/CarlosValdivia-hub/ESPLadderStudio" target="_blank">GitHub</a>
                 <a href="https://github.com/CarlosValdivia-hub/ESPLadderStudio/releases" target="_blank">Releases</a>
+                <a href="https://github.com/CarlosValdivia-hub/ESPLadderStudio/issues" target="_blank">Reportar Bugs</a>
+                <a href="#donate">Donar</a>
                 <a href="mailto:contacto@espladderstudio.dev">Contacto</a>
-                <a href="#">Donar</a>
             </div>
             <div class="footer-copy">
                 &copy; 2026 ESPLadder Studio &middot; Hecho con ❤️ para la comunidad ESP32
